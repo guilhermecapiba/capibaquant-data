@@ -1,0 +1,37 @@
+{
+  "date_utc": "2026-12-04",
+  "exposure_index": 0,
+  "stretch_0_100": 12,
+  "oos_strategies": [
+    {
+      "asset": "BTC/USD",
+      "strategy_id": "Z-K-CHOP14-100",
+      "sharpe_oos": 1.32,
+      "max_dd_oos_pct": 21,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "BTC/USD",
+      "strategy_id": "Y-LR30",
+      "sharpe_oos": 0.94,
+      "max_dd_oos_pct": 17.9,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "ETH/USD",
+      "strategy_id": "Z-K-F134",
+      "sharpe_oos": 0.91,
+      "max_dd_oos_pct": 53.5,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    }
+  ],
+  "daily_summary": "Leitura quantitativa 1D UTC (2026-12-04): Indice de Exposicao Tatica em 0% favoravel e termometro de Esticamento em 12/100. Registro estritamente observacional de modelos estatisticos com custo de 0,125% por lado, sem recomendacao de operacao.",
+  "meta": {
+    "sha256": "15f20ad41c4cfd70f095508022542460d4233ac30fa3fc5f0da2f38115d277f5",
+    "gatekeeper_status": "APROVADO",
+    "compliance": "Informativo/estatistico (CVM 19/20). Sem dados pessoais (LGPD)."
+  }
+}
