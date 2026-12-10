@@ -32,7 +32,7 @@
       "strategy_id": "Z-K-MFIR30-60-40",
       "sharpe_oos": 0.86,
       "max_dd_oos_pct": 53.4,
-      "state": "caixa",
+      "state": "posicionado",
       "friction_per_side_pct": 0.125
     },
     {
@@ -48,7 +48,7 @@
       "strategy_id": "OC-05",
       "sharpe_oos": 0.89,
       "max_dd_oos_pct": 32,
-      "state": "caixa",
+      "state": "posicionado",
       "friction_per_side_pct": 0.125
     },
     {
@@ -125,8 +125,267 @@
     }
   ],
   "daily_summary": "Leitura quantitativa 1D UTC (2026-12-09): Indice de Exposicao Tatica em 0% favoravel e termometro de Esticamento em 37/100. Registro estritamente observacional de modelos estatisticos com custo de 0,125% por lado, sem recomendacao de operacao.",
+  "prediction_track_record": {
+    "horizon_days": 7,
+    "entry_rule": "Open[t+1]",
+    "exit_rule": "Close[t+7]",
+    "round_trip_cost_pct": 0.25,
+    "directional_threshold_pct": 50,
+    "sample_start_utc": "2023-08-09",
+    "sample_end_utc": "2026-10-21",
+    "settled_calls": 493,
+    "hits": 268,
+    "misses": 225,
+    "neutral_days": 726,
+    "open_calls": 0,
+    "hit_rate_pct": 54.36,
+    "status": "ATIVO",
+    "recent_records": [
+      {
+        "date_utc": "2026-12-09",
+        "exposure_index": 0,
+        "stretch_0_100": 44,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-12-08",
+        "exposure_index": 0,
+        "stretch_0_100": 27,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-12-07",
+        "exposure_index": 0,
+        "stretch_0_100": 33,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-12-06",
+        "exposure_index": 0,
+        "stretch_0_100": 35,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-12-05",
+        "exposure_index": 0,
+        "stretch_0_100": 5,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-12-04",
+        "exposure_index": 0,
+        "stretch_0_100": 0,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-12-03",
+        "exposure_index": 0,
+        "stretch_0_100": 2,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-12-02",
+        "exposure_index": 0,
+        "stretch_0_100": 23,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-12-01",
+        "exposure_index": 0,
+        "stretch_0_100": 37,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-11-30",
+        "exposure_index": 0,
+        "stretch_0_100": 31,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-11-29",
+        "exposure_index": 0,
+        "stretch_0_100": 41,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-11-28",
+        "exposure_index": 0,
+        "stretch_0_100": 28,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-11-27",
+        "exposure_index": 0,
+        "stretch_0_100": 27,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-11-26",
+        "exposure_index": 0,
+        "stretch_0_100": 37,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-11-25",
+        "exposure_index": 0,
+        "stretch_0_100": 40,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-11-24",
+        "exposure_index": 0,
+        "stretch_0_100": 18,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-11-23",
+        "exposure_index": 0,
+        "stretch_0_100": 36,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-11-22",
+        "exposure_index": 0,
+        "stretch_0_100": 42,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-11-21",
+        "exposure_index": 0,
+        "stretch_0_100": 40,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-11-20",
+        "exposure_index": 0,
+        "stretch_0_100": 7,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-11-19",
+        "exposure_index": 0,
+        "stretch_0_100": 20,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-11-18",
+        "exposure_index": 0,
+        "stretch_0_100": 16,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-11-17",
+        "exposure_index": 0,
+        "stretch_0_100": 37,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-11-16",
+        "exposure_index": 0,
+        "stretch_0_100": 29,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-11-15",
+        "exposure_index": 0,
+        "stretch_0_100": 44,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-11-14",
+        "exposure_index": 0,
+        "stretch_0_100": 11,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-11-13",
+        "exposure_index": 0,
+        "stretch_0_100": 18,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-11-12",
+        "exposure_index": 0,
+        "stretch_0_100": 24,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-11-11",
+        "exposure_index": 9.91,
+        "stretch_0_100": 27,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
+      {
+        "date_utc": "2026-11-10",
+        "exposure_index": 9.88,
+        "stretch_0_100": 7,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      }
+    ]
+  },
   "meta": {
-    "sha256": "cda0a091329ac40a50cc17015c6e91b5cdd1e9e5fd38f62522e3383f288c35fe",
+    "sha256": "f6c4981961f5dfb306e68a34672331816256fff6b012fea7f822ae7be26386c4",
+    "sha256_scope": "Payload canonico de 5 chaves (date_utc, exposure_index, stretch_0_100, oos_strategies, daily_summary).",
     "gatekeeper_status": "APROVADO",
     "compliance": "Informativo/estatistico (CVM 19/20). Sem dados pessoais (LGPD)."
   }
