@@ -1,132 +1,132 @@
 {
-  "date_utc": "2026-12-08",
+  "date_utc": "2026-12-09",
   "exposure_index": 0,
-  "stretch_0_100": 26,
+  "stretch_0_100": 37,
   "oos_strategies": [
     {
-      "asset": "BTC/USD",
+      "asset": "BTC",
       "strategy_id": "Y-LR30",
-      "sharpe_oos": 0.85,
-      "max_dd_oos_pct": 40.6,
+      "sharpe_oos": 0.94,
+      "max_dd_oos_pct": 17.9,
       "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
-      "asset": "BTC/USD",
+      "asset": "BTC",
       "strategy_id": "Z-P-inside50-m20",
-      "sharpe_oos": 0.51,
-      "max_dd_oos_pct": 40.3,
+      "sharpe_oos": 0.93,
+      "max_dd_oos_pct": 22.3,
       "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
-      "asset": "BTC/USD",
+      "asset": "BTC",
       "strategy_id": "Z-K-CHOP14-100",
-      "sharpe_oos": 1.3,
-      "max_dd_oos_pct": 23.1,
+      "sharpe_oos": 1.32,
+      "max_dd_oos_pct": 21,
       "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
-      "asset": "BTC/USD",
+      "asset": "BTC",
       "strategy_id": "Z-K-MFIR30-60-40",
-      "sharpe_oos": 0.81,
+      "sharpe_oos": 0.86,
       "max_dd_oos_pct": 53.4,
       "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
-      "asset": "BTC/USD",
+      "asset": "BTC",
       "strategy_id": "X-ST7-2",
-      "sharpe_oos": 0.9,
+      "sharpe_oos": 0.83,
       "max_dd_oos_pct": 39.6,
       "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
-      "asset": "BTC/USD",
+      "asset": "BTC",
       "strategy_id": "OC-05",
-      "sharpe_oos": 0.88,
+      "sharpe_oos": 0.89,
       "max_dd_oos_pct": 32,
       "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
-      "asset": "ETH/USD",
+      "asset": "ETH",
       "strategy_id": "Z-K-MFIR10-55-45",
-      "sharpe_oos": 0.48,
+      "sharpe_oos": 0.59,
       "max_dd_oos_pct": 48.2,
       "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
-      "asset": "ETH/USD",
+      "asset": "ETH",
       "strategy_id": "Z-ST10-2.5",
-      "sharpe_oos": 0.37,
+      "sharpe_oos": 0.55,
       "max_dd_oos_pct": 58.6,
       "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
-      "asset": "ETH/USD",
+      "asset": "ETH",
       "strategy_id": "Z-MACD24-50-5",
-      "sharpe_oos": 0.64,
+      "sharpe_oos": 0.7,
       "max_dd_oos_pct": 48.6,
       "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
-      "asset": "ETH/USD",
+      "asset": "ETH",
       "strategy_id": "Z-K-FI34",
-      "sharpe_oos": 0.74,
+      "sharpe_oos": 0.91,
       "max_dd_oos_pct": 53.5,
       "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
-      "asset": "ETH/USD",
+      "asset": "ETH",
       "strategy_id": "R3-SHM-20-1.5-200",
-      "sharpe_oos": 0.6,
-      "max_dd_oos_pct": 39.5,
+      "sharpe_oos": 0.58,
+      "max_dd_oos_pct": 40.4,
       "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
-      "asset": "BNB/USD",
+      "asset": "BNB",
       "strategy_id": "X-EMAX8-30",
-      "sharpe_oos": 0.68,
+      "sharpe_oos": 0.83,
       "max_dd_oos_pct": 32.7,
       "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
-      "asset": "BNB/USD",
+      "asset": "BNB",
       "strategy_id": "R3-ULCER-14-5-50",
-      "sharpe_oos": 0.44,
-      "max_dd_oos_pct": 35.6,
+      "sharpe_oos": 0.56,
+      "max_dd_oos_pct": 37.9,
       "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
-      "asset": "BNB/USD",
+      "asset": "BNB",
       "strategy_id": "R3-ERK-14-0.45-50",
-      "sharpe_oos": 0.14,
-      "max_dd_oos_pct": 19.5,
+      "sharpe_oos": 0.54,
+      "max_dd_oos_pct": 25.1,
       "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
-      "asset": "XRP/USD",
+      "asset": "XRP",
       "strategy_id": "Z-K-SRSI21-21",
-      "sharpe_oos": 0.7,
-      "max_dd_oos_pct": 64,
+      "sharpe_oos": 0.88,
+      "max_dd_oos_pct": 58.5,
       "state": "caixa",
       "friction_per_side_pct": 0.125
     }
   ],
-  "daily_summary": "Leitura quantitativa 1D UTC (2026-12-08): Indice de Exposicao Tatica em 0% favoravel e termometro de Esticamento em 26/100. Todas as 15 estrategias OOS revalidadas ate 2026-12-08 (corte 70%/30%, custo 0,125% por lado) encontram-se em caixa. Registro estritamente observacional, sem recomendacao.",
+  "daily_summary": "Leitura quantitativa 1D UTC (2026-12-09): Indice de Exposicao Tatica em 0% favoravel e termometro de Esticamento em 37/100. Registro estritamente observacional de modelos estatisticos com custo de 0,125% por lado, sem recomendacao de operacao.",
   "meta": {
-    "sha256": "cf47b29875ad97f9acacef4e76ff0c73c25f8fa19076dd85504a949995779281",
+    "sha256": "cda0a091329ac40a50cc17015c6e91b5cdd1e9e5fd38f62522e3383f288c35fe",
     "gatekeeper_status": "APROVADO",
     "compliance": "Informativo/estatistico (CVM 19/20). Sem dados pessoais (LGPD)."
   }
