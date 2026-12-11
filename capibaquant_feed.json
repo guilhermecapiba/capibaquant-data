@@ -1,7 +1,7 @@
 {
   "date_utc": "2026-12-10",
   "exposure_index": 0,
-  "stretch_0_100": 16,
+  "stretch_0_100": 17,
   "oos_strategies": [
     {
       "asset": "BTC",
@@ -32,7 +32,7 @@
       "strategy_id": "Z-K-MFIR30-60-40",
       "sharpe_oos": 0.86,
       "max_dd_oos_pct": 53.4,
-      "state": "posicionado",
+      "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
@@ -48,7 +48,7 @@
       "strategy_id": "OC-05",
       "sharpe_oos": 0.89,
       "max_dd_oos_pct": 32,
-      "state": "posicionado",
+      "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
@@ -120,7 +120,7 @@
       "strategy_id": "Z-K-SRSI21-21",
       "sharpe_oos": 0.88,
       "max_dd_oos_pct": 58.5,
-      "state": "caixa",
+      "state": "posicionado",
       "friction_per_side_pct": 0.125
     },
     {
@@ -208,7 +208,7 @@
       "strategy_id": "Z-RSI7-60-45",
       "sharpe_oos": 1.76,
       "max_dd_oos_pct": 60.6,
-      "state": "posicionado",
+      "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
@@ -216,7 +216,7 @@
       "strategy_id": "Z-K-FIS5",
       "sharpe_oos": 1.39,
       "max_dd_oos_pct": 55.8,
-      "state": "posicionado",
+      "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
@@ -240,7 +240,7 @@
       "strategy_id": "Z-STO9-100-20-60",
       "sharpe_oos": 0.91,
       "max_dd_oos_pct": 21.9,
-      "state": "posicionado",
+      "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
@@ -248,7 +248,7 @@
       "strategy_id": "Z-K-ZS20-1.5-200",
       "sharpe_oos": 0.81,
       "max_dd_oos_pct": 16.5,
-      "state": "posicionado",
+      "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
@@ -256,7 +256,7 @@
       "strategy_id": "Z-K-SRSI10-10",
       "sharpe_oos": 1.84,
       "max_dd_oos_pct": 18.6,
-      "state": "posicionado",
+      "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
@@ -320,7 +320,7 @@
       "strategy_id": "Z-K-TSI10-5-7",
       "sharpe_oos": 0.55,
       "max_dd_oos_pct": 53.9,
-      "state": "posicionado",
+      "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
@@ -352,7 +352,7 @@
       "strategy_id": "Z-RVCCI20-100-50-2",
       "sharpe_oos": 0.7,
       "max_dd_oos_pct": 5.3,
-      "state": "posicionado",
+      "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
@@ -360,7 +360,7 @@
       "strategy_id": "Z-K-ZS20-1.5-100",
       "sharpe_oos": 1.04,
       "max_dd_oos_pct": 11.8,
-      "state": "posicionado",
+      "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
@@ -370,9 +370,65 @@
       "max_dd_oos_pct": 18.2,
       "state": "caixa",
       "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "BNB",
+      "strategy_id": "EMAX-8-30-S100",
+      "sharpe_oos": 1.12,
+      "max_dd_oos_pct": 24.5,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "SOL",
+      "strategy_id": "HMA-14-S200",
+      "sharpe_oos": 0.79,
+      "max_dd_oos_pct": 14.3,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "SOL",
+      "strategy_id": "HMA-14-BTC50",
+      "sharpe_oos": 0.78,
+      "max_dd_oos_pct": 23.8,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "BTC",
+      "strategy_id": "ROC-30-5-S150",
+      "sharpe_oos": 1.36,
+      "max_dd_oos_pct": 19.9,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "BTC",
+      "strategy_id": "DC-20-7-S200",
+      "sharpe_oos": 1.17,
+      "max_dd_oos_pct": 19.7,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "BTC",
+      "strategy_id": "KC-14-2.0",
+      "sharpe_oos": 1.14,
+      "max_dd_oos_pct": 20.7,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "BTC",
+      "strategy_id": "EMAX-15-40-S200",
+      "sharpe_oos": 1.21,
+      "max_dd_oos_pct": 27.1,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
     }
   ],
-  "daily_summary": "Leitura quantitativa 1D UTC (2026-12-10): Indice de Exposicao Tatica em 0% favoravel e termometro de Esticamento em 16/100. Registro estritamente observacional de modelos estatisticos com custo de 0,125% por lado, sem recomendacao de operacao.",
+  "daily_summary": "Leitura quantitativa 1D UTC (2026-12-10): Indice de Exposicao Tatica em 0% favoravel e termometro de Esticamento em 17/100. Registro estritamente observacional de modelos estatisticos com custo de 0,125% por lado, sem recomendacao de operacao.",
   "prediction_track_record": {
     "horizon_days": 7,
     "entry_rule": "Open[t+1]",
@@ -632,7 +688,7 @@
     ]
   },
   "meta": {
-    "sha256": "1d1ac61bb7df1bcb2f482e89114f39f15d0ec0d04dfe90c9b8f7b4d341af90c9",
+    "sha256": "7a394409d77701e6dfac147b7df62fd7da28bbcad853578582eec0fada06213d",
     "sha256_scope": "Payload canonico de 5 chaves (date_utc, exposure_index, stretch_0_100, oos_strategies, daily_summary).",
     "gatekeeper_status": "APROVADO",
     "compliance": "Informativo/estatistico (CVM 19/20). Sem dados pessoais (LGPD)."
