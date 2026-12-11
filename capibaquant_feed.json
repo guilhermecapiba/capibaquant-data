@@ -1,10 +1,11 @@
 {
   "date_utc": "2026-12-10",
   "exposure_index": 0,
-  "stretch_0_100": 17,
+  "stretch_0_100": 16,
   "oos_strategies": [
     {
       "asset": "BTC",
+      "par": "USD",
       "strategy_id": "Y-LR30",
       "sharpe_oos": 0.94,
       "max_dd_oos_pct": 17.9,
@@ -13,6 +14,7 @@
     },
     {
       "asset": "BTC",
+      "par": "USD",
       "strategy_id": "Z-P-inside50-m20",
       "sharpe_oos": 0.93,
       "max_dd_oos_pct": 22.3,
@@ -21,6 +23,7 @@
     },
     {
       "asset": "BTC",
+      "par": "USD",
       "strategy_id": "Z-K-CHOP14-100",
       "sharpe_oos": 1.32,
       "max_dd_oos_pct": 21,
@@ -29,6 +32,7 @@
     },
     {
       "asset": "BTC",
+      "par": "USD",
       "strategy_id": "Z-K-MFIR30-60-40",
       "sharpe_oos": 0.86,
       "max_dd_oos_pct": 53.4,
@@ -37,6 +41,7 @@
     },
     {
       "asset": "BTC",
+      "par": "USD",
       "strategy_id": "X-ST7-2",
       "sharpe_oos": 0.83,
       "max_dd_oos_pct": 39.6,
@@ -45,6 +50,7 @@
     },
     {
       "asset": "BTC",
+      "par": "USD",
       "strategy_id": "OC-05",
       "sharpe_oos": 0.89,
       "max_dd_oos_pct": 32,
@@ -53,6 +59,7 @@
     },
     {
       "asset": "ETH",
+      "par": "USD",
       "strategy_id": "Z-K-MFIR10-55-45",
       "sharpe_oos": 0.59,
       "max_dd_oos_pct": 48.2,
@@ -61,6 +68,7 @@
     },
     {
       "asset": "ETH",
+      "par": "USD",
       "strategy_id": "Z-ST10-2.5",
       "sharpe_oos": 0.55,
       "max_dd_oos_pct": 58.6,
@@ -69,6 +77,7 @@
     },
     {
       "asset": "ETH",
+      "par": "USD",
       "strategy_id": "Z-MACD24-50-5",
       "sharpe_oos": 0.7,
       "max_dd_oos_pct": 48.6,
@@ -77,6 +86,7 @@
     },
     {
       "asset": "ETH",
+      "par": "USD",
       "strategy_id": "Z-K-FI34",
       "sharpe_oos": 0.91,
       "max_dd_oos_pct": 53.5,
@@ -85,6 +95,7 @@
     },
     {
       "asset": "ETH",
+      "par": "USD",
       "strategy_id": "R3-SHM-20-1.5-200",
       "sharpe_oos": 0.58,
       "max_dd_oos_pct": 40.4,
@@ -93,6 +104,7 @@
     },
     {
       "asset": "BNB",
+      "par": "USD",
       "strategy_id": "X-EMAX8-30",
       "sharpe_oos": 0.83,
       "max_dd_oos_pct": 32.7,
@@ -101,6 +113,7 @@
     },
     {
       "asset": "BNB",
+      "par": "USD",
       "strategy_id": "R3-ULCER-14-5-50",
       "sharpe_oos": 0.56,
       "max_dd_oos_pct": 37.9,
@@ -109,6 +122,7 @@
     },
     {
       "asset": "BNB",
+      "par": "USD",
       "strategy_id": "R3-ERK-14-0.45-50",
       "sharpe_oos": 0.54,
       "max_dd_oos_pct": 25.1,
@@ -117,6 +131,7 @@
     },
     {
       "asset": "XRP",
+      "par": "USD",
       "strategy_id": "Z-K-SRSI21-21",
       "sharpe_oos": 0.88,
       "max_dd_oos_pct": 58.5,
@@ -125,6 +140,7 @@
     },
     {
       "asset": "XRP",
+      "par": "USD",
       "strategy_id": "Z-K-TSI40-20-7",
       "sharpe_oos": 0.86,
       "max_dd_oos_pct": 61.4,
@@ -133,6 +149,7 @@
     },
     {
       "asset": "XRP",
+      "par": "USD",
       "strategy_id": "Y-HMA34",
       "sharpe_oos": 1.08,
       "max_dd_oos_pct": 56.3,
@@ -141,6 +158,7 @@
     },
     {
       "asset": "XRP",
+      "par": "USD",
       "strategy_id": "Z-K-KST1.5-9",
       "sharpe_oos": 1.09,
       "max_dd_oos_pct": 58.5,
@@ -149,6 +167,7 @@
     },
     {
       "asset": "XRP",
+      "par": "USD",
       "strategy_id": "Z-MACD5-52-5",
       "sharpe_oos": 1.17,
       "max_dd_oos_pct": 51.6,
@@ -157,6 +176,7 @@
     },
     {
       "asset": "TRX",
+      "par": "USD",
       "strategy_id": "Z-CMmix12-0.6-0.4",
       "sharpe_oos": 0.6,
       "max_dd_oos_pct": 59.9,
@@ -165,6 +185,7 @@
     },
     {
       "asset": "TRX",
+      "par": "USD",
       "strategy_id": "Z-K-MFIR30-55-45",
       "sharpe_oos": 0.7,
       "max_dd_oos_pct": 44,
@@ -173,6 +194,7 @@
     },
     {
       "asset": "TRX",
+      "par": "USD",
       "strategy_id": "Z-P-engolfo100-5",
       "sharpe_oos": 0.83,
       "max_dd_oos_pct": 11,
@@ -181,6 +203,7 @@
     },
     {
       "asset": "TRX",
+      "par": "USD",
       "strategy_id": "Z-N-MACD29-60-20",
       "sharpe_oos": 0.6,
       "max_dd_oos_pct": 47.2,
@@ -189,6 +212,7 @@
     },
     {
       "asset": "TRX",
+      "par": "USD",
       "strategy_id": "Z-N-ST12-2.5",
       "sharpe_oos": 0.71,
       "max_dd_oos_pct": 40.2,
@@ -197,6 +221,7 @@
     },
     {
       "asset": "ZEC",
+      "par": "USD",
       "strategy_id": "Z-K-PV1.5-20",
       "sharpe_oos": 1.82,
       "max_dd_oos_pct": 49.8,
@@ -205,6 +230,7 @@
     },
     {
       "asset": "ZEC",
+      "par": "USD",
       "strategy_id": "Z-RSI7-60-45",
       "sharpe_oos": 1.76,
       "max_dd_oos_pct": 60.6,
@@ -213,6 +239,7 @@
     },
     {
       "asset": "ZEC",
+      "par": "USD",
       "strategy_id": "Z-K-FIS5",
       "sharpe_oos": 1.39,
       "max_dd_oos_pct": 55.8,
@@ -221,6 +248,7 @@
     },
     {
       "asset": "ZEC",
+      "par": "USD",
       "strategy_id": "Z-K-SQ14-2-1.5",
       "sharpe_oos": 1.7,
       "max_dd_oos_pct": 50.7,
@@ -229,6 +257,7 @@
     },
     {
       "asset": "ZEC",
+      "par": "USD",
       "strategy_id": "Z-N-CCI30",
       "sharpe_oos": 2.02,
       "max_dd_oos_pct": 55.5,
@@ -237,6 +266,7 @@
     },
     {
       "asset": "HYPE",
+      "par": "USD",
       "strategy_id": "Z-STO9-100-20-60",
       "sharpe_oos": 0.91,
       "max_dd_oos_pct": 21.9,
@@ -245,6 +275,7 @@
     },
     {
       "asset": "HYPE",
+      "par": "USD",
       "strategy_id": "Z-K-ZS20-1.5-200",
       "sharpe_oos": 0.81,
       "max_dd_oos_pct": 16.5,
@@ -253,6 +284,7 @@
     },
     {
       "asset": "HYPE",
+      "par": "USD",
       "strategy_id": "Z-K-SRSI10-10",
       "sharpe_oos": 1.84,
       "max_dd_oos_pct": 18.6,
@@ -261,6 +293,7 @@
     },
     {
       "asset": "HYPE",
+      "par": "USD",
       "strategy_id": "Z-ST8-1",
       "sharpe_oos": 1.43,
       "max_dd_oos_pct": 21.2,
@@ -269,6 +302,7 @@
     },
     {
       "asset": "HYPE",
+      "par": "USD",
       "strategy_id": "Z-BB10-1",
       "sharpe_oos": 1.97,
       "max_dd_oos_pct": 14.8,
@@ -277,6 +311,7 @@
     },
     {
       "asset": "DOGE",
+      "par": "USD",
       "strategy_id": "Z-MACD12-52-12",
       "sharpe_oos": 0.72,
       "max_dd_oos_pct": 61.9,
@@ -285,6 +320,7 @@
     },
     {
       "asset": "DOGE",
+      "par": "USD",
       "strategy_id": "Y-LR20",
       "sharpe_oos": 0.73,
       "max_dd_oos_pct": 39.4,
@@ -293,6 +329,7 @@
     },
     {
       "asset": "DOGE",
+      "par": "USD",
       "strategy_id": "Z-N-CCI46",
       "sharpe_oos": 0.63,
       "max_dd_oos_pct": 48.8,
@@ -301,6 +338,7 @@
     },
     {
       "asset": "DOGE",
+      "par": "USD",
       "strategy_id": "Z-N-KC10-1.5",
       "sharpe_oos": 0.72,
       "max_dd_oos_pct": 32,
@@ -309,6 +347,7 @@
     },
     {
       "asset": "DOGE",
+      "par": "USD",
       "strategy_id": "R3-ULCER-21-5-50",
       "sharpe_oos": 0.62,
       "max_dd_oos_pct": 55.3,
@@ -317,6 +356,7 @@
     },
     {
       "asset": "LINK",
+      "par": "USD",
       "strategy_id": "Z-K-TSI10-5-7",
       "sharpe_oos": 0.55,
       "max_dd_oos_pct": 53.9,
@@ -325,6 +365,7 @@
     },
     {
       "asset": "LINK",
+      "par": "USD",
       "strategy_id": "Z-N-BB14-1.2",
       "sharpe_oos": 0.53,
       "max_dd_oos_pct": 50,
@@ -333,6 +374,7 @@
     },
     {
       "asset": "LINK",
+      "par": "USD",
       "strategy_id": "R3-DMID-20-20-50",
       "sharpe_oos": 0.7,
       "max_dd_oos_pct": 46.8,
@@ -341,6 +383,7 @@
     },
     {
       "asset": "LINK",
+      "par": "USD",
       "strategy_id": "R3-SHM-30-2-50",
       "sharpe_oos": 0.51,
       "max_dd_oos_pct": 45.5,
@@ -349,6 +392,7 @@
     },
     {
       "asset": "AAVE",
+      "par": "USD",
       "strategy_id": "Z-RVCCI20-100-50-2",
       "sharpe_oos": 0.7,
       "max_dd_oos_pct": 5.3,
@@ -357,6 +401,7 @@
     },
     {
       "asset": "AAVE",
+      "par": "USD",
       "strategy_id": "Z-K-ZS20-1.5-100",
       "sharpe_oos": 1.04,
       "max_dd_oos_pct": 11.8,
@@ -365,6 +410,7 @@
     },
     {
       "asset": "AAVE",
+      "par": "USD",
       "strategy_id": "Z-RVMIN10-150-1",
       "sharpe_oos": 1.11,
       "max_dd_oos_pct": 18.2,
@@ -373,6 +419,7 @@
     },
     {
       "asset": "BNB",
+      "par": "USD",
       "strategy_id": "EMAX-8-30-S100",
       "sharpe_oos": 1.12,
       "max_dd_oos_pct": 24.5,
@@ -381,6 +428,7 @@
     },
     {
       "asset": "SOL",
+      "par": "USD",
       "strategy_id": "HMA-14-S200",
       "sharpe_oos": 0.79,
       "max_dd_oos_pct": 14.3,
@@ -389,6 +437,7 @@
     },
     {
       "asset": "SOL",
+      "par": "USD",
       "strategy_id": "HMA-14-BTC50",
       "sharpe_oos": 0.78,
       "max_dd_oos_pct": 23.8,
@@ -397,6 +446,7 @@
     },
     {
       "asset": "BTC",
+      "par": "USD",
       "strategy_id": "ROC-30-5-S150",
       "sharpe_oos": 1.36,
       "max_dd_oos_pct": 19.9,
@@ -405,6 +455,7 @@
     },
     {
       "asset": "BTC",
+      "par": "USD",
       "strategy_id": "DC-20-7-S200",
       "sharpe_oos": 1.17,
       "max_dd_oos_pct": 19.7,
@@ -413,6 +464,7 @@
     },
     {
       "asset": "BTC",
+      "par": "USD",
       "strategy_id": "KC-14-2.0",
       "sharpe_oos": 1.14,
       "max_dd_oos_pct": 20.7,
@@ -421,14 +473,51 @@
     },
     {
       "asset": "BTC",
+      "par": "USD",
       "strategy_id": "EMAX-15-40-S200",
       "sharpe_oos": 1.21,
       "max_dd_oos_pct": 27.1,
       "state": "caixa",
       "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "BNB",
+      "par": "BTC",
+      "strategy_id": "BNBBTC-HMA-34",
+      "sharpe_oos": 0.75,
+      "max_dd_oos_pct": 19.96,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "BNB",
+      "par": "BTC",
+      "strategy_id": "BNBBTC-MACD-20-50-16",
+      "sharpe_oos": 0.61,
+      "max_dd_oos_pct": 18.34,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "SOL",
+      "par": "BTC",
+      "strategy_id": "SOLBTC-KC-20-1.0",
+      "sharpe_oos": 0.59,
+      "max_dd_oos_pct": 18.85,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "SOL",
+      "par": "BTC",
+      "strategy_id": "SOLBTC-RSI-10-60-45",
+      "sharpe_oos": 0.53,
+      "max_dd_oos_pct": 21.83,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
     }
   ],
-  "daily_summary": "Leitura quantitativa 1D UTC (2026-12-10): Indice de Exposicao Tatica em 0% favoravel e termometro de Esticamento em 17/100. Registro estritamente observacional de modelos estatisticos com custo de 0,125% por lado, sem recomendacao de operacao.",
+  "daily_summary": "Leitura quantitativa 1D UTC (2026-12-10): Indice de Exposicao Tatica em 0% favoravel e termometro de Esticamento em 16/100. Registro estritamente observacional de modelos estatisticos com custo de 0,125% por lado, sem recomendacao de operacao.",
   "prediction_track_record": {
     "horizon_days": 7,
     "entry_rule": "Open[t+1]",
@@ -688,7 +777,7 @@
     ]
   },
   "meta": {
-    "sha256": "7a394409d77701e6dfac147b7df62fd7da28bbcad853578582eec0fada06213d",
+    "sha256": "cb1069bd1f09519c32aefe34d9105f2d8c6c85f36a600b7c5bf789ebd3c9b9bf",
     "sha256_scope": "Payload canonico de 5 chaves (date_utc, exposure_index, stretch_0_100, oos_strategies, daily_summary).",
     "gatekeeper_status": "APROVADO",
     "compliance": "Informativo/estatistico (CVM 19/20). Sem dados pessoais (LGPD)."
