@@ -866,6 +866,33 @@
       "max_dd_oos_pct": 16.25,
       "state": "caixa",
       "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "DOGE",
+      "par": "BTC",
+      "strategy_id": "DOGEBTC-TRIX-9-7-USD100",
+      "sharpe_oos": 0.79,
+      "max_dd_oos_pct": 1777258800000,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "AAVE",
+      "par": "BTC",
+      "strategy_id": "AAVEBTC-SRSI-9-15-80-ST8-USD50",
+      "sharpe_oos": 0.99,
+      "max_dd_oos_pct": 1773802800000,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "XRP",
+      "par": "BTC",
+      "strategy_id": "XRPBTC-PPO-5-15-5-AND100",
+      "sharpe_oos": 1.59,
+      "max_dd_oos_pct": 21.28,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
     }
   ],
   "daily_summary": "Leitura quantitativa 1D UTC (2026-12-11): Indice de Exposicao Tatica em 0% favoravel e termometro de Esticamento em 29/100. Registro estritamente observacional de modelos estatisticos com custo de 0,125% por lado, sem recomendacao de operacao.",
@@ -1128,7 +1155,7 @@
     ]
   },
   "meta": {
-    "sha256": "f670349ca454e8d611b758ac0973346b6bc3e1f95dab8dd096dccdc3b85770ec",
+    "sha256": "2fe94e23669edd307da8530e2838bf480b9f359e09bdd5029ddb384d39a42659",
     "sha256_scope": "Payload canonico de 5 chaves (date_utc, exposure_index, stretch_0_100, oos_strategies, daily_summary).",
     "gatekeeper_status": "APROVADO",
     "compliance": "Informativo/estatistico (CVM 19/20). Sem dados pessoais (LGPD)."
