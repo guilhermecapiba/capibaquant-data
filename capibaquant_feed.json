@@ -1,7 +1,7 @@
 {
-  "date_utc": "2026-12-10",
+  "date_utc": "2026-12-11",
   "exposure_index": 0,
-  "stretch_0_100": 16,
+  "stretch_0_100": 29,
   "oos_strategies": [
     {
       "asset": "BTC",
@@ -495,7 +495,7 @@
       "strategy_id": "BNBBTC-MACD-20-50-16",
       "sharpe_oos": 0.61,
       "max_dd_oos_pct": 18.34,
-      "state": "caixa",
+      "state": "posicionado",
       "friction_per_side_pct": 0.125
     },
     {
@@ -504,7 +504,7 @@
       "strategy_id": "SOLBTC-KC-20-1.0",
       "sharpe_oos": 0.59,
       "max_dd_oos_pct": 18.85,
-      "state": "caixa",
+      "state": "posicionado",
       "friction_per_side_pct": 0.125
     },
     {
@@ -513,11 +513,119 @@
       "strategy_id": "SOLBTC-RSI-10-60-45",
       "sharpe_oos": 0.53,
       "max_dd_oos_pct": 21.83,
+      "state": "posicionado",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "BNB",
+      "par": "USD",
+      "strategy_id": "ROC-20-3-BTC100",
+      "sharpe_oos": 0.91,
+      "max_dd_oos_pct": 22.73,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "SOL",
+      "par": "USD",
+      "strategy_id": "MACD-5-13-5-BTC50",
+      "sharpe_oos": 1.28,
+      "max_dd_oos_pct": 16.67,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "SOL",
+      "par": "USD",
+      "strategy_id": "TSI-13-7-7-BTC50",
+      "sharpe_oos": 1.07,
+      "max_dd_oos_pct": 25.22,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "SOL",
+      "par": "USD",
+      "strategy_id": "ROC-5-3-BTC100",
+      "sharpe_oos": 0.92,
+      "max_dd_oos_pct": 14.12,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "LINK",
+      "par": "USD",
+      "strategy_id": "KC-14-1.5",
+      "sharpe_oos": 1.06,
+      "max_dd_oos_pct": 28.61,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "AAVE",
+      "par": "USD",
+      "strategy_id": "RV-RSI2-30-70-S50",
+      "sharpe_oos": 1.53,
+      "max_dd_oos_pct": 16.88,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "BNB",
+      "par": "BTC",
+      "strategy_id": "BNBBTC-CMO-9-20--10-BTC100",
+      "sharpe_oos": 1.21,
+      "max_dd_oos_pct": 13.18,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "BNB",
+      "par": "BTC",
+      "strategy_id": "BNBBTC-HYS-EMA14-1p-BTC100",
+      "sharpe_oos": 1.08,
+      "max_dd_oos_pct": 18.21,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "BNB",
+      "par": "BTC",
+      "strategy_id": "BNBBTC-COPP-7-14-8-BTC100",
+      "sharpe_oos": 0.87,
+      "max_dd_oos_pct": 17.84,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "SOL",
+      "par": "BTC",
+      "strategy_id": "SOLBTC-ZLEMA-50-USD100",
+      "sharpe_oos": 0.74,
+      "max_dd_oos_pct": 18.86,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "SOL",
+      "par": "BTC",
+      "strategy_id": "SOLBTC-PPO-12-26-9-USD100",
+      "sharpe_oos": 0.61,
+      "max_dd_oos_pct": 15.91,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "ETH",
+      "par": "BTC",
+      "strategy_id": "ETHBTC-CMO-21-0-0-BTC50",
+      "sharpe_oos": 0.69,
+      "max_dd_oos_pct": 14.14,
       "state": "caixa",
       "friction_per_side_pct": 0.125
     }
   ],
-  "daily_summary": "Leitura quantitativa 1D UTC (2026-12-10): Indice de Exposicao Tatica em 0% favoravel e termometro de Esticamento em 16/100. Registro estritamente observacional de modelos estatisticos com custo de 0,125% por lado, sem recomendacao de operacao.",
+  "daily_summary": "Leitura quantitativa 1D UTC (2026-12-11): Indice de Exposicao Tatica em 0% favoravel e termometro de Esticamento em 29/100. Registro estritamente observacional de modelos estatisticos com custo de 0,125% por lado, sem recomendacao de operacao.",
   "prediction_track_record": {
     "horizon_days": 7,
     "entry_rule": "Open[t+1]",
@@ -529,11 +637,19 @@
     "settled_calls": 493,
     "hits": 268,
     "misses": 225,
-    "neutral_days": 726,
+    "neutral_days": 727,
     "open_calls": 0,
     "hit_rate_pct": 54.36,
     "status": "ATIVO",
     "recent_records": [
+      {
+        "date_utc": "2026-12-10",
+        "exposure_index": 0,
+        "stretch_0_100": 16,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
       {
         "date_utc": "2026-12-09",
         "exposure_index": 0,
@@ -765,19 +881,11 @@
         "call": "NEUTRO",
         "net_return_pct": null,
         "status": "NEUTRO"
-      },
-      {
-        "date_utc": "2026-11-10",
-        "exposure_index": 9.88,
-        "stretch_0_100": 7,
-        "call": "NEUTRO",
-        "net_return_pct": null,
-        "status": "NEUTRO"
       }
     ]
   },
   "meta": {
-    "sha256": "cb1069bd1f09519c32aefe34d9105f2d8c6c85f36a600b7c5bf789ebd3c9b9bf",
+    "sha256": "b775041bb389a5dcd71088047576b77bb5375d6dd38ec05a5d6751ffb2da0fab",
     "sha256_scope": "Payload canonico de 5 chaves (date_utc, exposure_index, stretch_0_100, oos_strategies, daily_summary).",
     "gatekeeper_status": "APROVADO",
     "compliance": "Informativo/estatistico (CVM 19/20). Sem dados pessoais (LGPD)."
