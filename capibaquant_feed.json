@@ -857,6 +857,15 @@
       "max_dd_oos_pct": 21.57,
       "state": "caixa",
       "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "ETH",
+      "par": "BTC",
+      "strategy_id": "ETHBTC-CRSI5-25-S15-ST8-USD200",
+      "sharpe_oos": 0.77,
+      "max_dd_oos_pct": 16.25,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
     }
   ],
   "daily_summary": "Leitura quantitativa 1D UTC (2026-12-11): Indice de Exposicao Tatica em 0% favoravel e termometro de Esticamento em 29/100. Registro estritamente observacional de modelos estatisticos com custo de 0,125% por lado, sem recomendacao de operacao.",
@@ -1119,7 +1128,7 @@
     ]
   },
   "meta": {
-    "sha256": "d228dae8cdd74d1e50815d13619a35e95d8e741649a25c55a423d8ae9f8d5afc",
+    "sha256": "f670349ca454e8d611b758ac0973346b6bc3e1f95dab8dd096dccdc3b85770ec",
     "sha256_scope": "Payload canonico de 5 chaves (date_utc, exposure_index, stretch_0_100, oos_strategies, daily_summary).",
     "gatekeeper_status": "APROVADO",
     "compliance": "Informativo/estatistico (CVM 19/20). Sem dados pessoais (LGPD)."
