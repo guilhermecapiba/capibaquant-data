@@ -628,8 +628,8 @@
       "asset": "AAVE",
       "par": "USD",
       "strategy_id": "Z-RVQ2-50-1",
-      "sharpe_oos": 1.27,
-      "max_dd_oos_pct": 23.36,
+      "sharpe_oos": 1.53,
+      "max_dd_oos_pct": 19.83,
       "state": "caixa",
       "friction_per_side_pct": 0.125
     },
@@ -975,7 +975,7 @@
     ]
   },
   "meta": {
-    "sha256": "8fa087922022a996a25eb6264c653c8285620ee04b4c81aefe78ab30a51f8bc5",
+    "sha256": "4e7dbd6089d1f045449e7fb5e77a12904a1221ae0a185762942b1d50d0c1d2d4",
     "sha256_scope": "Payload canonico de 5 chaves (date_utc, exposure_index, stretch_0_100, oos_strategies, daily_summary).",
     "gatekeeper_status": "APROVADO",
     "compliance": "Informativo/estatistico (CVM 19/20). Sem dados pessoais (LGPD)."
