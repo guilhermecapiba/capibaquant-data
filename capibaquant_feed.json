@@ -288,7 +288,7 @@
       "strategy_id": "Z-K-SRSI10-10",
       "sharpe_oos": 1.84,
       "max_dd_oos_pct": 18.6,
-      "state": "caixa",
+      "state": "posicionado",
       "friction_per_side_pct": 0.125
     },
     {
@@ -360,7 +360,7 @@
       "strategy_id": "Z-K-TSI10-5-7",
       "sharpe_oos": 0.55,
       "max_dd_oos_pct": 53.9,
-      "state": "caixa",
+      "state": "posicionado",
       "friction_per_side_pct": 0.125
     },
     {
@@ -504,7 +504,7 @@
       "strategy_id": "SOLBTC-KC-20-1.0",
       "sharpe_oos": 0.59,
       "max_dd_oos_pct": 18.85,
-      "state": "posicionado",
+      "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
@@ -621,6 +621,96 @@
       "strategy_id": "ETHBTC-CMO-21-0-0-BTC50",
       "sharpe_oos": 0.69,
       "max_dd_oos_pct": 14.14,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "AAVE",
+      "par": "USD",
+      "strategy_id": "Z-RVQ2-50-1",
+      "sharpe_oos": 1.27,
+      "max_dd_oos_pct": 23.36,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "AAVE",
+      "par": "BTC",
+      "strategy_id": "Z-RVQ2-100-2",
+      "sharpe_oos": 0.99,
+      "max_dd_oos_pct": 18,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "AAVE",
+      "par": "BTC",
+      "strategy_id": "Z-RVQ2-150-2",
+      "sharpe_oos": 0.84,
+      "max_dd_oos_pct": 18,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "SOL",
+      "par": "BTC",
+      "strategy_id": "SOLBTC-MACD-16-34-9-USD100",
+      "sharpe_oos": 0.77,
+      "max_dd_oos_pct": 16.38,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "ETH",
+      "par": "BTC",
+      "strategy_id": "ETHBTC-ROC-20-3-USD50",
+      "sharpe_oos": 0.66,
+      "max_dd_oos_pct": 20.01,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "XRP",
+      "par": "BTC",
+      "strategy_id": "XRPBTC-MACD-16-34-9-BTC100",
+      "sharpe_oos": 1.54,
+      "max_dd_oos_pct": 25.19,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "XRP",
+      "par": "BTC",
+      "strategy_id": "XRPBTC-HMA-14-BTC100",
+      "sharpe_oos": 1.34,
+      "max_dd_oos_pct": 26.19,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "DOGE",
+      "par": "BTC",
+      "strategy_id": "DOGEBTC-HMA-14-BTC100",
+      "sharpe_oos": 0.94,
+      "max_dd_oos_pct": 22.21,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "DOGE",
+      "par": "BTC",
+      "strategy_id": "DOGEBTC-MACD-8-17-9-USD100",
+      "sharpe_oos": 0.76,
+      "max_dd_oos_pct": 29.5,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "DOGE",
+      "par": "BTC",
+      "strategy_id": "DOGEBTC-LR-34-USD100",
+      "sharpe_oos": 0.74,
+      "max_dd_oos_pct": 26.63,
       "state": "caixa",
       "friction_per_side_pct": 0.125
     }
@@ -885,7 +975,7 @@
     ]
   },
   "meta": {
-    "sha256": "b775041bb389a5dcd71088047576b77bb5375d6dd38ec05a5d6751ffb2da0fab",
+    "sha256": "8fa087922022a996a25eb6264c653c8285620ee04b4c81aefe78ab30a51f8bc5",
     "sha256_scope": "Payload canonico de 5 chaves (date_utc, exposure_index, stretch_0_100, oos_strategies, daily_summary).",
     "gatekeeper_status": "APROVADO",
     "compliance": "Informativo/estatistico (CVM 19/20). Sem dados pessoais (LGPD)."
