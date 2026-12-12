@@ -812,6 +812,51 @@
       "max_dd_oos_pct": 26.9,
       "state": "caixa",
       "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "LINK",
+      "par": "BTC",
+      "strategy_id": "LINKBTC-RV-RSI7-30-H5-NOF",
+      "sharpe_oos": 1.72,
+      "max_dd_oos_pct": 14.65,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "TRX",
+      "par": "BTC",
+      "strategy_id": "TRXBTC-PB-S10-3p-H10-BTC_DN100",
+      "sharpe_oos": 0.82,
+      "max_dd_oos_pct": 12.33,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "TRX",
+      "par": "BTC",
+      "strategy_id": "TRXBTC-RV-RSI2-30-H10-BTC_DN50",
+      "sharpe_oos": 0.89,
+      "max_dd_oos_pct": 27.72,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "TRX",
+      "par": "BTC",
+      "strategy_id": "TRXBTC-DROP-5-5p-H10-ST8-BTC_DN50",
+      "sharpe_oos": 1.19,
+      "max_dd_oos_pct": 18.37,
+      "state": "posicionado",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "ETH",
+      "par": "BTC",
+      "strategy_id": "ETHBTC-ZSC-14--1.5-H10-USD50",
+      "sharpe_oos": 1.29,
+      "max_dd_oos_pct": 21.57,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
     }
   ],
   "daily_summary": "Leitura quantitativa 1D UTC (2026-12-11): Indice de Exposicao Tatica em 0% favoravel e termometro de Esticamento em 29/100. Registro estritamente observacional de modelos estatisticos com custo de 0,125% por lado, sem recomendacao de operacao.",
@@ -1074,7 +1119,7 @@
     ]
   },
   "meta": {
-    "sha256": "f71f43430e092b9423e8414edc0cbac1e146d613eeca4dec52c29a702d6f38e7",
+    "sha256": "d228dae8cdd74d1e50815d13619a35e95d8e741649a25c55a423d8ae9f8d5afc",
     "sha256_scope": "Payload canonico de 5 chaves (date_utc, exposure_index, stretch_0_100, oos_strategies, daily_summary).",
     "gatekeeper_status": "APROVADO",
     "compliance": "Informativo/estatistico (CVM 19/20). Sem dados pessoais (LGPD)."
