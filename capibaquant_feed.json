@@ -713,6 +713,78 @@
       "max_dd_oos_pct": 26.63,
       "state": "caixa",
       "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "LINK",
+      "par": "BTC",
+      "strategy_id": "LINKBTC-RV-RSI7-30-S10-NOF",
+      "sharpe_oos": 1.41,
+      "max_dd_oos_pct": 17.58,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "LINK",
+      "par": "BTC",
+      "strategy_id": "LINKBTC-RV-RSI5-30-S10-OR100",
+      "sharpe_oos": 1.4,
+      "max_dd_oos_pct": 12.82,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "LINK",
+      "par": "BTC",
+      "strategy_id": "LINKBTC-RV-RSI3-20-S10-BTC150",
+      "sharpe_oos": 1.09,
+      "max_dd_oos_pct": 17.08,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "LINK",
+      "par": "BTC",
+      "strategy_id": "LINKBTC-RSI-MOM-7-60-50-OR100",
+      "sharpe_oos": 0.77,
+      "max_dd_oos_pct": 26.53,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "AAVE",
+      "par": "BTC",
+      "strategy_id": "AAVEBTC-RV-RSI2-35-65-USD50",
+      "sharpe_oos": 1.75,
+      "max_dd_oos_pct": 12.19,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "AAVE",
+      "par": "BTC",
+      "strategy_id": "AAVEBTC-SRSI-REV-7-15-80-USD50",
+      "sharpe_oos": 1.23,
+      "max_dd_oos_pct": 16.83,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "XRP",
+      "par": "BTC",
+      "strategy_id": "XRPBTC-TSI-14-7-5-USD150",
+      "sharpe_oos": 1.35,
+      "max_dd_oos_pct": 26.32,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
+    },
+    {
+      "asset": "DOGE",
+      "par": "BTC",
+      "strategy_id": "DOGEBTC-HMA-9-BTC200",
+      "sharpe_oos": 0.99,
+      "max_dd_oos_pct": 28.19,
+      "state": "caixa",
+      "friction_per_side_pct": 0.125
     }
   ],
   "daily_summary": "Leitura quantitativa 1D UTC (2026-12-11): Indice de Exposicao Tatica em 0% favoravel e termometro de Esticamento em 29/100. Registro estritamente observacional de modelos estatisticos com custo de 0,125% por lado, sem recomendacao de operacao.",
@@ -975,7 +1047,7 @@
     ]
   },
   "meta": {
-    "sha256": "4e7dbd6089d1f045449e7fb5e77a12904a1221ae0a185762942b1d50d0c1d2d4",
+    "sha256": "e54c0e1c7d2fc894866b8df261fc19a23ac0194492be676f2d2e7699ec9087c8",
     "sha256_scope": "Payload canonico de 5 chaves (date_utc, exposure_index, stretch_0_100, oos_strategies, daily_summary).",
     "gatekeeper_status": "APROVADO",
     "compliance": "Informativo/estatistico (CVM 19/20). Sem dados pessoais (LGPD)."
