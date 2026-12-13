@@ -1,7 +1,7 @@
 {
-  "date_utc": "2026-12-11",
+  "date_utc": "2026-12-12",
   "exposure_index": 0,
-  "stretch_0_100": 29,
+  "stretch_0_100": 32,
   "oos_strategies": [
     {
       "asset": "BTC",
@@ -81,7 +81,7 @@
       "strategy_id": "Z-MACD24-50-5",
       "sharpe_oos": 0.7,
       "max_dd_oos_pct": 48.6,
-      "state": "caixa",
+      "state": "posicionado",
       "friction_per_side_pct": 0.125
     },
     {
@@ -162,7 +162,7 @@
       "strategy_id": "Z-K-KST1.5-9",
       "sharpe_oos": 1.09,
       "max_dd_oos_pct": 58.5,
-      "state": "caixa",
+      "state": "posicionado",
       "friction_per_side_pct": 0.125
     },
     {
@@ -513,7 +513,7 @@
       "strategy_id": "SOLBTC-RSI-10-60-45",
       "sharpe_oos": 0.53,
       "max_dd_oos_pct": 21.83,
-      "state": "posicionado",
+      "state": "caixa",
       "friction_per_side_pct": 0.125
     },
     {
@@ -639,7 +639,7 @@
       "strategy_id": "Z-RVQ2-100-2",
       "sharpe_oos": 0.99,
       "max_dd_oos_pct": 18,
-      "state": "caixa",
+      "state": "posicionado",
       "friction_per_side_pct": 0.125
     },
     {
@@ -648,7 +648,7 @@
       "strategy_id": "Z-RVQ2-150-2",
       "sharpe_oos": 0.84,
       "max_dd_oos_pct": 18,
-      "state": "caixa",
+      "state": "posicionado",
       "friction_per_side_pct": 0.125
     },
     {
@@ -904,7 +904,7 @@
       "friction_per_side_pct": 0.125
     }
   ],
-  "daily_summary": "Leitura quantitativa 1D UTC (2026-12-11): Indice de Exposicao Tatica em 0% favoravel e termometro de Esticamento em 29/100. Registro estritamente observacional de modelos estatisticos com custo de 0,125% por lado, sem recomendacao de operacao.",
+  "daily_summary": "Leitura quantitativa 1D UTC (2026-12-12): Indice de Exposicao Tatica em 0% favoravel e termometro de Esticamento em 32/100. Registro estritamente observacional de modelos estatisticos com custo de 0,125% por lado, sem recomendacao de operacao.",
   "prediction_track_record": {
     "horizon_days": 7,
     "entry_rule": "Open[t+1]",
@@ -916,11 +916,19 @@
     "settled_calls": 493,
     "hits": 268,
     "misses": 225,
-    "neutral_days": 727,
+    "neutral_days": 728,
     "open_calls": 0,
     "hit_rate_pct": 54.36,
     "status": "ATIVO",
     "recent_records": [
+      {
+        "date_utc": "2026-12-11",
+        "exposure_index": 0,
+        "stretch_0_100": 29,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
       {
         "date_utc": "2026-12-10",
         "exposure_index": 0,
@@ -1152,19 +1160,11 @@
         "call": "NEUTRO",
         "net_return_pct": null,
         "status": "NEUTRO"
-      },
-      {
-        "date_utc": "2026-11-11",
-        "exposure_index": 9.91,
-        "stretch_0_100": 27,
-        "call": "NEUTRO",
-        "net_return_pct": null,
-        "status": "NEUTRO"
       }
     ]
   },
   "meta": {
-    "sha256": "c893f91fe4f9e1c8709786f5069a26ac3d2d4c637eddfedbbb3a96b26b82c29a",
+    "sha256": "bda073a595feb27776a238cc2b0468d4f55a9889385f9f9b8f1225c821572dc5",
     "sha256_scope": "Payload canonico de 5 chaves (date_utc, exposure_index, stretch_0_100, oos_strategies, daily_summary).",
     "gatekeeper_status": "APROVADO",
     "compliance": "Informativo/estatistico (CVM 19/20). Sem dados pessoais (LGPD)."
