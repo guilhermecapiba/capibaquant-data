@@ -1,7 +1,7 @@
 {
-  "date_utc": "2026-12-17",
+  "date_utc": "2026-12-18",
   "exposure_index": 0,
-  "stretch_0_100": 33,
+  "stretch_0_100": 37,
   "oos_strategies": [
     {
       "asset": "BTC",
@@ -144,7 +144,7 @@
       "strategy_id": "CQ-XRP-USD-04",
       "sharpe_oos": 0.86,
       "max_dd_oos_pct": 61.4,
-      "state": "sem_confluencia",
+      "state": "posicionado",
       "friction_per_side_pct": 0.125
     },
     {
@@ -243,7 +243,7 @@
       "strategy_id": "CQ-ZEC-USD-01",
       "sharpe_oos": 1.39,
       "max_dd_oos_pct": 55.8,
-      "state": "sem_confluencia",
+      "state": "posicionado",
       "friction_per_side_pct": 0.125
     },
     {
@@ -904,7 +904,7 @@
       "friction_per_side_pct": 0.125
     }
   ],
-  "daily_summary": "Leitura quantitativa 1D UTC (2026-12-17): Indice de Exposicao Tatica em 0% favoravel e termometro de Esticamento em 33/100. Registro estritamente observacional de modelos estatisticos com custo de 0,125% por lado, sem recomendacao de operacao.",
+  "daily_summary": "Leitura quantitativa 1D UTC (2026-12-18): Indice de Exposicao Tatica em 0% favoravel e termometro de Esticamento em 37/100. Registro estritamente observacional de modelos estatisticos com custo de 0,125% por lado, sem recomendacao de operacao.",
   "prediction_track_record": {
     "horizon_days": 7,
     "entry_rule": "Open[t+1]",
@@ -916,11 +916,19 @@
     "settled_calls": 493,
     "hits": 268,
     "misses": 225,
-    "neutral_days": 733,
+    "neutral_days": 734,
     "open_calls": 0,
     "hit_rate_pct": 54.36,
     "status": "ATIVO",
     "recent_records": [
+      {
+        "date_utc": "2026-12-17",
+        "exposure_index": 0,
+        "stretch_0_100": 34,
+        "call": "NEUTRO",
+        "net_return_pct": null,
+        "status": "NEUTRO"
+      },
       {
         "date_utc": "2026-12-16",
         "exposure_index": 0,
@@ -1152,19 +1160,11 @@
         "call": "NEUTRO",
         "net_return_pct": null,
         "status": "NEUTRO"
-      },
-      {
-        "date_utc": "2026-11-17",
-        "exposure_index": 0,
-        "stretch_0_100": 37,
-        "call": "NEUTRO",
-        "net_return_pct": null,
-        "status": "NEUTRO"
       }
     ]
   },
   "meta": {
-    "sha256": "597dcea3734fa3590ee60bdbd198ba9f90fb3814baec19eb25562673ffd4e000",
+    "sha256": "6a8bb12b489a6e02104dd95f760535e6a11d773b259fef2036a29f20b4b0c3e0",
     "sha256_scope": "Payload canonico de 5 chaves (date_utc, exposure_index, stretch_0_100, oos_strategies, daily_summary).",
     "gatekeeper_status": "APROVADO",
     "compliance": "Informativo/estatistico (CVM 19/20). Sem dados pessoais (LGPD)."
